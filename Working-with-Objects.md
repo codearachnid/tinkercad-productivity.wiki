@@ -1,0 +1,2 @@
+### Object Alignment
+When aligning objects, you can _free move_ all objects to alignment points or anchor a single objects for other to move in reference. First select all objects to align, then click on the "align" button, before selecting the align points click on the object that you want objects to reference align **TO**. Then select the align points and the object you selected will not move while the other object(s) align.
