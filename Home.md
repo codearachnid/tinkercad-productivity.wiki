@@ -1,1 +1,1 @@
-Welcome to the tinkercad-productivity wiki!
+[Become a pro with Tinkercad](https://www.tinkercad.com/blog/22-tips-for-working-faster-in-tinkercad)
